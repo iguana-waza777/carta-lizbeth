@@ -1,0 +1,191 @@
+/*====================================================
+                RESPONSIVE
+====================================================*/
+
+
+/* TABLETS */
+
+@media(max-width:900px){
+
+
+
+    .intro h1{
+
+
+        font-size:3rem;
+
+
+    }
+
+
+
+    .intro p{
+
+
+        font-size:1.1rem;
+
+
+    }
+
+
+
+    .envelope{
+
+
+        transform:scale(.85);
+
+
+    }
+
+
+
+}
+
+
+
+/* CELULARES */
+
+@media(max-width:600px){
+
+
+
+    body{
+
+
+        overflow:hidden;
+
+
+    }
+
+
+
+
+    .container{
+
+
+        padding:15px;
+
+
+    }
+
+
+
+
+    .intro{
+
+
+        margin-bottom:50px;
+
+
+    }
+
+
+
+
+    .intro h1{
+
+
+        font-size:2.2rem;
+
+
+        letter-spacing:2px;
+
+
+    }
+
+
+
+
+    .intro p{
+
+
+        font-size:1rem;
+
+
+    }
+
+
+
+
+
+    .envelope{
+
+
+        transform:
+
+        scale(.65);
+
+
+    }
+
+
+
+
+    .paper{
+
+
+        width:360px;
+
+
+    }
+
+
+
+
+    .paper-content{
+
+
+        padding:30px;
+
+
+    }
+
+
+
+
+    .paper-content p{
+
+
+        font-size:1rem;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* CELULARES PEQUEÑOS */
+
+
+@media(max-width:380px){
+
+
+
+    .intro h1{
+
+
+        font-size:1.8rem;
+
+
+    }
+
+
+
+    .envelope{
+
+
+        transform:
+
+        scale(.55);
+
+
+    }
+
+
+
+}

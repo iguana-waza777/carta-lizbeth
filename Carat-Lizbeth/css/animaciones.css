@@ -1,0 +1,358 @@
+/*====================================================
+                ANIMACIONES GENERALES
+====================================================*/
+
+
+/*------------------------------
+        SOBRE FLOTANDO
+------------------------------*/
+
+
+@keyframes floatEnvelope{
+
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+
+}
+
+
+
+
+/*------------------------------
+        APARECER
+------------------------------*/
+
+
+@keyframes fadeIn{
+
+
+    from{
+
+        opacity:0;
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+    }
+
+
+}
+
+
+
+
+/*------------------------------
+        SUBIR
+------------------------------*/
+
+
+@keyframes slideUp{
+
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(50px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+
+
+}
+
+
+
+
+/*------------------------------
+        BRILLO
+------------------------------*/
+
+
+@keyframes glow{
+
+
+    0%{
+
+        filter:
+        drop-shadow(
+        0 0 5px white
+        );
+
+    }
+
+
+    50%{
+
+        filter:
+        drop-shadow(
+        0 0 20px white
+        );
+
+    }
+
+
+    100%{
+
+        filter:
+        drop-shadow(
+        0 0 5px white
+        );
+
+    }
+
+
+}
+
+
+
+
+/*------------------------------
+        ESTRELLAS
+------------------------------*/
+
+
+@keyframes starsMove{
+
+
+    from{
+
+        transform:
+        translateY(0);
+
+    }
+
+
+    to{
+
+        transform:
+        translateY(400px);
+
+    }
+
+
+}
+
+
+
+
+/*------------------------------
+        CORAZON LATIDO
+------------------------------*/
+
+
+@keyframes heartbeat{
+
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+
+    25%{
+
+        transform:scale(1.15);
+
+    }
+
+
+    40%{
+
+        transform:scale(1);
+
+    }
+
+
+    60%{
+
+        transform:scale(1.12);
+
+    }
+
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+
+}
+
+
+
+
+/*------------------------------
+        ROTACION
+------------------------------*/
+
+
+@keyframes rotate{
+
+
+    from{
+
+        transform:
+        rotate(0deg);
+
+    }
+
+
+    to{
+
+        transform:
+        rotate(360deg);
+
+    }
+
+
+}
+
+
+
+
+/*------------------------------
+        PETALOS
+------------------------------*/
+
+
+@keyframes fallPetal{
+
+
+    0%{
+
+
+        opacity:0;
+
+
+        transform:
+
+        translateY(-100px)
+
+        rotate(0deg);
+
+
+    }
+
+
+
+    20%{
+
+
+        opacity:1;
+
+
+    }
+
+
+
+    100%{
+
+
+        opacity:0;
+
+
+        transform:
+
+
+        translateY(900px)
+
+        rotate(720deg);
+
+
+    }
+
+
+}
+
+
+
+
+
+/*------------------------------
+        APLICACIONES
+------------------------------*/
+
+
+.envelope{
+
+
+    animation:
+
+    floatEnvelope 4s ease-in-out infinite;
+
+
+}
+
+
+
+.stars{
+
+
+    animation:
+
+    starsMove 50s linear infinite;
+
+
+}
+
+.petalo{
+
+
+    position:absolute;
+
+
+    width:15px;
+
+    height:15px;
+
+
+    background:#ff8fab;
+
+
+    border-radius:
+
+    100% 0 100% 0;
+
+
+    animation:
+
+    fallPetal linear infinite;
+
+
+}

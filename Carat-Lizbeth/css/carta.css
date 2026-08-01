@@ -1,0 +1,325 @@
+/* ======================================
+        SOBRE PRINCIPAL
+====================================== */
+
+
+.envelope{
+
+
+    position:relative;
+
+
+    width:430px;
+
+    height:280px;
+
+
+    cursor:pointer;
+
+
+    perspective:1200px;
+
+
+    transform-style:preserve-3d;
+
+
+}
+
+
+
+
+/* ======================================
+        PARTE TRASERA
+====================================== */
+
+
+.back{
+
+
+    position:absolute;
+
+
+    inset:0;
+
+
+    background:#f4dfb7;
+
+
+    border-radius:12px;
+
+
+    z-index:1;
+
+
+}
+
+
+
+
+/* ======================================
+            HOJA OCULTA
+====================================== */
+
+
+.paper{
+
+
+    position:absolute;
+
+
+    width:390px;
+
+
+    min-height:500px;
+
+
+    left:20px;
+
+
+    bottom:20px;
+
+
+    background:#fffdf8;
+
+
+    border-radius:8px;
+
+
+    z-index:4;
+
+
+    transform:
+
+    translateY(350px);
+
+
+    opacity:0;
+
+
+    transition:
+
+    transform 1.5s ease,
+
+    opacity 1s ease;
+
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.3);
+
+
+}
+
+
+
+
+.paper-content{
+
+
+    padding:45px;
+
+
+}
+
+
+
+.paper-content h2{
+
+
+    text-align:center;
+
+
+    color:#c94f7c;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+.paper-content p{
+
+
+    color:#333;
+
+
+    line-height:1.8;
+
+
+    font-size:1.1rem;
+
+
+}
+
+
+
+
+/* ======================================
+        FRENTE DEL SOBRE
+====================================== */
+
+
+.front{
+
+
+    position:absolute;
+
+
+    inset:0;
+
+
+    background:#e9c98c;
+
+
+    z-index:5;
+
+
+
+    clip-path:
+
+    polygon(
+
+    0 100%,
+
+    0 35%,
+
+    50% 75%,
+
+    100% 35%,
+
+    100% 100%
+
+    );
+
+
+}
+
+
+
+
+/* ======================================
+            TAPA
+====================================== */
+
+
+.flap{
+
+
+    position:absolute;
+
+
+    top:0;
+
+    left:0;
+
+
+    width:100%;
+
+    height:170px;
+
+
+    background:#f1d39d;
+
+
+    clip-path:
+
+    polygon(
+
+    0 0,
+
+    50% 100%,
+
+    100% 0
+
+    );
+
+
+    transform-origin:top;
+
+
+    z-index:10;
+
+
+    transition:
+
+    transform 1.2s ease;
+
+
+}
+
+
+
+
+/* ======================================
+            SOMBRA
+====================================== */
+
+
+.envelope::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:380px;
+
+
+    height:30px;
+
+
+    bottom:-35px;
+
+
+    left:25px;
+
+
+    background:rgba(0,0,0,.3);
+
+
+    filter:blur(15px);
+
+
+    border-radius:50%;
+
+
+}
+
+
+
+
+/* ======================================
+        ESTADO ABIERTO
+====================================== */
+
+
+.envelope.open .flap{
+
+
+    transform:
+
+    rotateX(180deg);
+
+
+}
+
+
+
+
+.envelope.open .paper{
+
+    z-index:20;
+
+    transform:
+
+    translateY(-300px);
+
+
+    opacity:1;
+
+
+}
